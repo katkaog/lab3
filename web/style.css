@@ -1,0 +1,71 @@
+html {
+    color-scheme: light;
+    --pink: #b62062;
+    --light-pink: #ffe4ef;
+}
+
+body {
+    max-width: 940px;
+    margin: 28px auto;
+    padding: 0 14px;
+    background: white;
+    font: 16px Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+header span { margin: 0 8px; }
+
+h1, h2, a, form { color: var(--pink); }
+
+.graph-and-form {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.graph {
+    width: 50%;
+    border: 2px solid var(--pink);
+    box-sizing: border-box;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: crosshair;
+}
+
+form { width: 45%; }
+input, button { font: inherit; accent-color: var(--pink); }
+#x { width: 12em; max-width: 100%; box-sizing: border-box; }
+
+.choices label, #r-buttons button { margin-right: 6px; }
+.choices input {
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+}
+#clear-history { margin-bottom: 10px; }
+
+button, th { background: var(--light-pink); }
+button { padding: 6px 10px; cursor: pointer; }
+button[aria-pressed="true"], .check {
+    background: var(--pink);
+    color: white;
+}
+.check { margin-top: 14px; }
+
+.error { color: #a00020; }
+.error:empty { display: none; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td {
+    border: 1px solid var(--pink);
+    padding: 8px;
+    text-align: center;
+}

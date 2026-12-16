@@ -1,0 +1,11 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:forEach var="result" items="${results}">
+    <tr data-x="${result.x}" data-y="${result.y}" data-r="${result.r}" data-hit="${result.hit}">
+        <td>${result.x}</td>
+        <td>${result.y}</td>
+        <td>${result.r}</td>
+        <td>${result.hit ? 'Попадание' : 'Промах'}</td>
+        <td class="result-date" data-timestamp="${result.timestamp}"></td>
+        <td><c:out value="${result.durationMs}" /></td>
+    </tr>
+</c:forEach>
